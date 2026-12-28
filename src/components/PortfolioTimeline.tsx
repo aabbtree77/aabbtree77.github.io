@@ -21,7 +21,7 @@ const PortfolioTimeline: React.FC = () => {
         </div>
         <div className="text-base lg:text-xl timeline-end mb-10">
           <time className="font-mono italic">2014 - Now</time>
-          <div className="text-xl lg:text-2xl font-black">OpenGL, Blender, ESP32, ATmega, enc28j60, Adast Maxima, Linux, C, C++, Python, PyTorch, Web, Go, SQLite, sqlc, Caddy, Docker Compose, Hetzner VPS, git, P2P, AI, OpenCode...</div>
+          <div className="text-xl lg:text-2xl font-black">3D, embedded, web</div>
         </div>
         <hr />
       </li>
@@ -44,7 +44,7 @@ const PortfolioTimeline: React.FC = () => {
         <div className="text-base lg:text-xl timeline-start md:text-end mb-10">
           <time className="font-mono italic">2000 - 2014</time>
           <div className="text-xl lg:text-2xl font-black">
-            Linear algebra, calculus, Matlab.  
+            linear algebra, calculus, Matlab  
           </div>
         </div>
         <hr />
