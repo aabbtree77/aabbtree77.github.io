@@ -21,7 +21,7 @@ const PortfolioTimeline: React.FC = () => {
         </div>
         <div className="text-base lg:text-xl timeline-end mb-10">
           <time className="font-mono italic">2014 - Now</time>
-          <div className="text-xl lg:text-2xl font-black">Distributed Systems</div>
+          <div className="text-xl lg:text-2xl font-black">No money: web, OpenGL, GLTF2, GLFW, Nim, D, Blender, physics, tensors, embedded, ESP32, ATmega, enc28j60, routers, MQTT, Adast Maxima MS 80, Linux, MicroPython, Python, PyTorch, CART, BBOB, CEC, CMAES, ARRDE, SLSQP, MNIST, HTML, CSS, Tailwind, daisyUI, Js, Ts, MERN, React, Go, SQLite, sqlc, Caddy, Docker Compose, Hetzner VPS, ssh, git, P2P, AI, OpenCode...</div>
         </div>
         <hr />
       </li>
@@ -44,7 +44,7 @@ const PortfolioTimeline: React.FC = () => {
         <div className="text-base lg:text-xl timeline-start md:text-end mb-10">
           <time className="font-mono italic">2000 - 2014</time>
           <div className="text-xl lg:text-2xl font-black">
-            Vectors and Vectorization  
+            Money: linear algebra, calculus, Matlab.  
           </div>
         </div>
         <hr />
